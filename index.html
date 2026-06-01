@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organiza2 - Bienvenido</title>
+    <link rel="stylesheet" href="diseño.css">
+</head>
+<body>
+    <p id="reloj"></p>
+    <script src="script.js"></script>
+    <div class="menu-btn" onclick="abrirMenu()">☰</div>
+    <div id="menu" class="menu-lateral">
+        <div class="cerrar-menu" onclick="cerrarMenu()">✖</div>
+        <div class="logo">✓ Organiza2</div>
+        <div class="menu-opciones">
+        <a href="Organiza2.php" class="activo">
+            🏠 Inicio
+        </a>
+        <a href="tareas.php">
+            📝 Tareas
+        </a>
+        <a href="calendario.php">
+            📅 Calendario
+        </a>
+        <a href="prioridades.php">
+            🔔 Prioridades
+        </a>
+    </div>
+    <div class="menu-bottom">
+        <a href="iniciar_sesion.php">
+            👤 Iniciar sesión
+        </a>
+        <a href="#" class="nav-item" onclick="toggleDarkMode()">
+            🌙 <span id="modeText">Modo oscuro</span>
+        </a>
+    </div>
+</div>
+
+    <div class="hero">
+        <h1 class="titulo">Organiza2</h1>
+        <p class="subtitulo">Organiza tus tareas, proyectos <br> y exámenes en un solo lugar para mantenerte siempre al día.</p>
+        <a href="iniciar_sesion.php" class="btn-empezar">Empezar</a>
+
+        <div class="cards">
+            <div class="card">
+                <div class="icono">📅</div>
+                <div>
+                    <h3>Planeación organizada</h3>
+                    <p>Tus horarios en un vistazo.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icono">📋</div>
+                <div>
+                    <h3>Control de actividades</h3>
+                    <p>Entregas y exámenes organizados.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icono">⭐</div>
+                <div>
+                    <h3>Lo importante primero</h3>
+                    <p>Prioriza esto.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </body>
+</html>
